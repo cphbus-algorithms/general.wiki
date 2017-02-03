@@ -4,7 +4,7 @@ In this Wiki we will try to share tips and tricks and other algorithm stuff.
 
 
 ## A helper class to read files into string arrays
-```
+```java
 package dk.cphbusiness.shakespeare;
 
 import java.io.IOException;
