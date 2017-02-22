@@ -27,10 +27,10 @@ public class FileUtility {
   
   }
   
-  // usage:
-  // ------------------------
-  //   String[] words = 
-  //       FileUtility.toStringArray("PathToTheFile.txt", "[^A-Za-z]");
+// usage:
+// ------------------------
+//   String[] words = 
+//       FileUtility.toStringArray("PathToTheFile.txt", "[^A-Za-z]");
 ```
 
 ## A small method that can be used to ensure the array `words` is actually sorted
