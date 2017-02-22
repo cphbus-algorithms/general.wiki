@@ -1,2 +1,2 @@
-Binary Search Tree
-Flexible Array
+* [Binary Search Tree](Binary Search Tree)
+* Flexible Array
