@@ -2,6 +2,9 @@ Welcome to the Algorithms and Data Structure wiki!
 
 In this Wiki we will try to share tips and tricks and other algorithm stuff.
 
+Some nice links:
+
+ * [Min Heap Simulation](http://cs.usfca.edu/~galles/visualization/Heap.html)
 
 ## A helper class to read files into string arrays
 ```java
